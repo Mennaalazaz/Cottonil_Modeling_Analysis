@@ -1,0 +1,5 @@
+# Large BI & data files
+dashboard.pbix
+COTTONIL_Data/
+*.csv
+*.pbix
